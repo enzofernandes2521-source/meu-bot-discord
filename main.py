@@ -3,7 +3,7 @@ import discord
 from discord.ext import commands
 import os
 
-TOKEN = os.getenv("DISCORD_TOKEN")
+TOKEN = os.getenv("MTU4NzY5NTQyODgzNTczNzY1NA.GbvYqe.XsVk3MdQpWWvG9Ne_aXOj970UxdOI-J_VQV0LE")
 
 intents = discord.Intents.default()
 intents.message_content = True
@@ -22,4 +22,5 @@ async def ola(ctx):
 async def ping(ctx):
     await ctx.send(f"Pong! 🏓 {round(bot.latency * 1000)}ms")
 
-bot.run(MTU4NzY5NTQyODgzNTczNzY1NA.Gj4q73.7VJUt9qfi-Mbgmq_9kuwuMFH2us196lxQV7RP8)
+bot.run(TOKEN)
+
